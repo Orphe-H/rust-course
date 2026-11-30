@@ -7,7 +7,7 @@ fn afficher_mesure(nom: &str, valeur: usize) {
 }
 
 fn contient_tiret(texte: &str) -> bool {
-    texte.contains("-")
+    texte.contains('-')
 }
 
 fn est_blanc(texte: &str) -> bool {
