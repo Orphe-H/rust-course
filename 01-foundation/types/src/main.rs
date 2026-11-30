@@ -74,5 +74,5 @@ fn main() {
 
 // Q1 : "Bobby" est un &str parce qu'il est emprunter et stocker de façon optimale parce qu'on ne va pas modifier sa valeur.
 // Q2 : .len() retourne un usize plutôt qu'un i32 parce que le usize peut contenir des valeurs très grandes et forcément
-// non signés car elle contient la longueur de strucutre qui peuvent être vide ou contenir un peu ou énormément d'éléments.
+// non signés car elle contient la longueur de structure qui peuvent être vide ou contenir un peu ou énormément d'éléments.
 // Q3 : j'ai besoin d'un String plutôt qu'un &str quand je dois modifier la valeur de la variable.
