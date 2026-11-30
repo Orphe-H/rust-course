@@ -11,7 +11,7 @@ fn contient_tiret(texte: &str) -> bool {
 }
 
 fn est_blanc(texte: &str) -> bool {
-    texte.is_empty()
+    texte.trim().is_empty()
 }
 
 fn calcul_double(nombre: i32) -> i32 {
