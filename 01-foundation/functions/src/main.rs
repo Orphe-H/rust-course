@@ -29,6 +29,13 @@ fn calcul_double(nombre: i32) -> i32 {
       */
 }
 
+fn mot_utile(mot: &str) -> bool {
+    if est_blanc(mot) {
+        return false;
+    }
+    true
+}
+
 fn main() {
     afficher_titre();
     afficher_mesure("celsius", "celsius".len());
@@ -47,4 +54,11 @@ fn main() {
 
     let nombre = 26;
     println!("Le double de {} est {}.", nombre, calcul_double(26));
+
+    let mot = "Hello!";
+    if mot_utile(mot) {
+        println!("Mot utile.");
+    } else {
+        println!("Mot inutile.");
+    }
 }
