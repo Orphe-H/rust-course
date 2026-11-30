@@ -36,6 +36,10 @@ fn mot_utile(mot: &str) -> bool {
     true
 }
 
+fn analyser(texte: &str) -> (bool, usize) {
+    (contient_tiret(texte), texte.len())
+}
+
 fn main() {
     afficher_titre();
     afficher_mesure("celsius", "celsius".len());
@@ -61,4 +65,17 @@ fn main() {
     } else {
         println!("Mot inutile.");
     }
+
+    let (analyse_vide, analyse_len) = analyser("Hello world!");
+    if analyse_vide {
+        println!("analyse mot : Vide, longueur : {}", analyse_len);
+    } else {
+        println!("analyse mot : Non vide, longueur : {}", analyse_len);
+    }
+
+    let resultat_analyse = analyser("Hello world!");
+    println!(
+        "resultat analyse : {} {}",
+        resultat_analyse.0, resultat_analyse.1
+    );
 }
