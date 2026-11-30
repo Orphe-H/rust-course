@@ -2,7 +2,7 @@
 
 **Rappel : Rust est typé statiquement**
 
-Chaque valeur a un type connu à la compilation. Rust le déduit souvent tout seul (`let x = 5;`), mais tu peux l’écrire explicitement avec :.
+Chaque valeur a un type connu à la compilation. Rust le déduit souvent tout seul (`let x = 5;`), mais tu peux l’écrire explicitement avec :
 
 ```rust
 let age: u32 = 25;
@@ -77,12 +77,12 @@ println!("{}", nom); // Bobby Orphé
 
 **Comparaison**
 
-|                        | &str                          | String                |
-| :--------------------- | :---------------------------- | :-------------------- |
-| Qui possède le texte ? | Quelqu’un d’autre Ta variable |
-| Modifiable ?           | Non                           | Oui (avec mut)        |
-| Taille                 | Fixe                          | Peut grandir          |
-| Exemple                | "Bobby"                       | String::from("Bobby") |
+|                        | &str              | String                |
+| :--------------------- | :---------------- | :-------------------- |
+| Qui possède le texte ? | Quelqu’un d’autre | Ta variable           |
+| Modifiable ?           | Non               | Oui (avec `mut`)        |
+| Taille                 | Fixe              | Peut grandir          |
+| Exemple                | "Bobby"           | `String::from("Bobby")` |
 
 Une analogie : `&str` est comme **consulter un livre à la bibliothèque** (tu le lis, tu ne peux pas l’annoter). `String` est comme **posséder ton propre cahier** (tu peux écrire dedans, le rallonger).
 
@@ -135,7 +135,7 @@ Lis ces ressources **après** avoir tenté l’exercice.
 
 ## Partie 4 : mini-cas
 
-Déclare une ligne let ligne = "DATABASE_URL=";, puis sans chercher à parser pour l’instant :
+Déclare une ligne `let ligne = "DATABASE_URL=";`, puis sans chercher à parser pour l’instant :
 
 1. Affiche sa longueur.
 2. Vérifie avec une méthode de str si elle contient le caractère = et stocke le résultat dans un bool.
