@@ -6,9 +6,9 @@ Course to learn the Rust programming language
 ```text
 rust-course /
 ├─ 01-foundation /
-|  └── variables
-|  └── types
-|  └── functions
+|  └── a-variables
+|  └── b-types
+|  └── c-functions
 ├─ 02-file-manipulation
 ├─ 03-error-handling
 └── ...
