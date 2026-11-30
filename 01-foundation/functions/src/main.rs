@@ -72,11 +72,14 @@ fn main() {
         println!("Mot inutile.");
     }
 
-    let (analyse_vide, analyse_len) = analyser("Hello world!");
-    if analyse_vide {
-        println!("analyse mot : Vide, longueur : {}", analyse_len);
+    let (a_tiret, analyse_longueur) = analyser("2024-05-12");
+    if a_tiret {
+        println!("2024-05-12 contient '-' longueur : {}", analyse_longueur);
     } else {
-        println!("analyse mot : Non vide, longueur : {}", analyse_len);
+        println!(
+            "2024-05-12 ne contient pas '-' longueur : {}",
+            analyse_longueur
+        );
     }
 
     let resultat_analyse = analyser("Hello world!");
