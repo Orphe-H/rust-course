@@ -14,6 +14,21 @@ fn est_blanc(texte: &str) -> bool {
     texte.is_empty()
 }
 
+fn calcul_double(nombre: i32) -> i32 {
+    nombre * 2
+    /*
+       17 | fn erreur_double(nombre : i32) -> i32 {
+    |    -------------                  ^^^ expected `i32`, found `()`
+    |    |
+    |    implicitly returns `()` as its body has no tail or `return` expression
+         18 |     nombre * 2;
+    |               - help: remove this semicolon to return this value
+
+         For more information about this error, try `rustc --explain E0308`.
+         error: could not compile `functions` (bin "functions") due to 1 previous error
+      */
+}
+
 fn main() {
     afficher_titre();
     afficher_mesure("celsius", "celsius".len());
@@ -29,4 +44,7 @@ fn main() {
     } else {
         println!("N'est pas vide.");
     }
+
+    let nombre = 26;
+    println!("Le double de {} est {}.", nombre, calcul_double(26));
 }
