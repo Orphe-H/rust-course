@@ -63,7 +63,7 @@ fn main() {
     }
 
     let nombre = 26;
-    println!("Le double de {} est {}.", nombre, calcul_double(26));
+    println!("Le double de {} est {}.", nombre, calcul_double(nombre));
 
     let mot = "Hello!";
     if mot_utile(mot) {
