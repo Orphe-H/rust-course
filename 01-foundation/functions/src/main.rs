@@ -79,3 +79,8 @@ fn main() {
         resultat_analyse.0, resultat_analyse.1
     );
 }
+
+// Validation
+// 1. Parce que Rust ne déduit pas les types des paramètres et ça permet de comprendre ce que fait la fonction en une lecture.
+// 2. Une instruction ne produit pas de valeur tandis qu'une expression produit une valeur. Le ; est considéré comme une expression.
+// 3. Pour cette fonction on utilise un &str car on ne veut pas modfier la valeur de la chaîne de caractères.
