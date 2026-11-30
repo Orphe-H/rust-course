@@ -50,10 +50,16 @@ fn main() {
         println!("Ne contient pas tiret.");
     }
 
-    if est_blanc("   ") {
-        println!("Est vide.");
+    if est_blanc("") {
+        println!("'' est blanc.");
     } else {
-        println!("N'est pas vide.");
+        println!("'' n'est pas blanc.");
+    }
+
+    if est_blanc("   ") {
+        println!("'  ' est blanc.");
+    } else {
+        println!("'  ' n'est pas blanc.");
     }
 
     let nombre = 26;
