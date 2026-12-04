@@ -41,6 +41,12 @@ fn afficher_signe(n: i32) {
     } else {
         "+"
     };
+    /* } else if n == 0 {
+       |  ____________^
+    40 | |         "0"
+       | |         --- found here
+    41 | |     };
+       | |_____^ expected `&str`, found `()` */
     println!("{} est de signe {}", n, signe);
 }
 
