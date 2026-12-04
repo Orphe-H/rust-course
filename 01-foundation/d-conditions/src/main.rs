@@ -49,4 +49,18 @@ fn main() {
 
     let chien: &str = "chat";
     comparer_textes(chat, chien);
+
+    let a = 5;
+    let b = 10;
+    println!("{}", a < b && b < 20);
+    println!("{}", a > b || b > 5);
+    println!("{}", !(a == b));
+
+    println!("{}", (a < b) && (b < 20));
+    println!("{}", (a > b) || (b > 5));
+    println!("{}", !(a == b));
+
+    println!("{}", a < b && b < 20);
+    println!("{}", a > b || b > 5);
+    println!("{}", !(a == b));
 }
