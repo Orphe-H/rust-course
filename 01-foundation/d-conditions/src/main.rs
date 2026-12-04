@@ -17,6 +17,22 @@ fn comparer_textes(texte1: &str, texte2: &str) {
     println!("{} inférieur à {} : {}", texte1, texte2, texte1 < texte2);
 }
 
+fn conditions_combinees() {
+    let a = 5;
+    let b = 10;
+    println!("{}", a < b && b < 20);
+    println!("{}", a > b || b > 5);
+    println!("{}", !(a == b));
+
+    println!("{}", (a < b) && (b < 20));
+    println!("{}", (a > b) || (b > 5));
+    println!("{}", !(a == b));
+
+    println!("{}", a < b && b < 20);
+    println!("{}", a > b || b > 5);
+    println!("{}", !(a == b));
+}
+
 fn main() {
     let reussite: bool = true;
     let note: u32 = 13;
@@ -50,17 +66,5 @@ fn main() {
     let chien: &str = "chat";
     comparer_textes(chat, chien);
 
-    let a = 5;
-    let b = 10;
-    println!("{}", a < b && b < 20);
-    println!("{}", a > b || b > 5);
-    println!("{}", !(a == b));
-
-    println!("{}", (a < b) && (b < 20));
-    println!("{}", (a > b) || (b > 5));
-    println!("{}", !(a == b));
-
-    println!("{}", a < b && b < 20);
-    println!("{}", a > b || b > 5);
-    println!("{}", !(a == b));
+    conditions_combinees();
 }
