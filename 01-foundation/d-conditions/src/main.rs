@@ -33,6 +33,17 @@ fn conditions_combinees() {
     println!("{}", !(a == b));
 }
 
+fn afficher_signe(n: i32) {
+    let signe = if n < 0 {
+        "-"
+    } else if n == 0 {
+        "0"
+    } else {
+        "+"
+    };
+    println!("{} est de signe {}", n, signe);
+}
+
 fn main() {
     let reussite: bool = true;
     let note: u32 = 13;
@@ -67,4 +78,8 @@ fn main() {
     comparer_textes(chat, chien);
 
     conditions_combinees();
+
+    afficher_signe(-5);
+    afficher_signe(0);
+    afficher_signe(7);
 }
