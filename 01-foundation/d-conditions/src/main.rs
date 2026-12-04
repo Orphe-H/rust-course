@@ -10,6 +10,13 @@ fn categorie_temperature(temperature: i32) {
     }
 }
 
+fn comparer_textes(texte1: &str, texte2: &str) {
+    println!("Comparaison de {} et {}", texte1, texte2);
+    println!("egalité : {}", texte1 == texte2);
+    println!("différence : {}", texte1 != texte2);
+    println!("{} inférieur à {} : {}", texte1, texte2, texte1 < texte2);
+}
+
 fn main() {
     let reussite: bool = true;
     let note: u32 = 13;
@@ -35,4 +42,11 @@ fn main() {
     categorie_temperature(8);
     categorie_temperature(20);
     categorie_temperature(31);
+
+    let chat: &str = "chat";
+    let chien: &str = "chien";
+    comparer_textes(chat, chien);
+
+    let chien: &str = "chat";
+    comparer_textes(chat, chien);
 }
