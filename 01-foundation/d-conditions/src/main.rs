@@ -124,6 +124,19 @@ fn categorie_temperature_match(temperature: i32) {
     }
 }
 
+fn nom_jour(jour: i32) {
+	match jour {
+		1 => println!("lundi"),
+		2 => println!("mardi"),
+		3 => println!("mercredi"),
+		4 => println!("jeudi"),
+		5 => println!("vendredi"),
+		6 => println!("samedi"),
+		7 => println!("dimanche"),
+		_ => println!("jour invalide")
+	}
+}
+
 fn main() {
     let reussite: bool = true;
     let note: u32 = 13;
@@ -179,4 +192,7 @@ fn main() {
     categorie_temperature_match(20);
     categorie_temperature_match(31);
     // on obtient les mêmes résultats
+
+    let jour: i32 = 4;
+    nom_jour(jour);
 }
