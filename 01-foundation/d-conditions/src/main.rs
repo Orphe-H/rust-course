@@ -111,7 +111,7 @@ fn resultat_note(note: i32) {
     match note {
         8 | 9 => println!("repêchage"),
         0..=9 => println!("échec"),
-        10..=20 => println!("échec"),
+        10..=20 => println!("réussite"),
         _ => println!("note invalide"),
     }
 }
