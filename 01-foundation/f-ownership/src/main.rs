@@ -31,6 +31,35 @@ fn ajouter_exclamation(texte: &mut String) {
 	texte.push_str(" !");
 }
 
+fn exercice4() {
+	let mut voiture = String::from("Nissan");
+	let new_voiture = &mut voiture;
+	// let new_voiture_2 = &mut voiture;
+	ajouter_exclamation(new_voiture);
+	/*  error[E0499]: cannot borrow `voiture` as mutable more than once at a time */
+	// ajouter_exclamation(new_voiture_2);
+	println!("{}", new_voiture);
+	// println!("{}", new_voiture_2);
+
+	// let s = String::from("Mercedes");
+	// ajouter_exclamation(&s);
+	/* error[E0308]: mismatched types
+  --> src/main.rs:45:22
+   |
+	45 |     ajouter_exclamation(&s);
+   |     ------------------- ^^ types differ in mutability
+   |     |
+   |     arguments to this function are incorrect
+   |
+   = note: expected mutable reference `&mut String`
+                      found reference `&String`
+	note: function defined here
+  --> src/main.rs:30:4
+   |
+	30 | fn ajouter_exclamation(texte: &mut String) {
+   |    ^^^^^^^^^^^^^^^^^^^ ------------------ */
+}
+
 fn main() {
 	exercice1();
 
@@ -42,4 +71,6 @@ fn main() {
 	let ma_chaine = &mut chaine;
 	ajouter_exclamation(ma_chaine);
 	println!("{}", ma_chaine);
+
+	exercice4();
 }
