@@ -12,7 +12,7 @@ fn categorie_temperature(temperature: i32) {
 
 fn comparer_textes(texte1: &str, texte2: &str) {
     println!("Comparaison de {} et {}", texte1, texte2);
-    println!("egalité : {}", texte1 == texte2);
+    println!("égalité : {}", texte1 == texte2);
     println!("différence : {}", texte1 != texte2);
     println!("{} inférieur à {} : {}", texte1, texte2, texte1 < texte2);
 }
