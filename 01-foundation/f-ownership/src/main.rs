@@ -60,6 +60,10 @@ fn exercice4() {
    |    ^^^^^^^^^^^^^^^^^^^ ------------------ */
 }
 
+fn premiers_caracteres(texte: &str, n: usize) -> &str {
+	&texte[..n]
+}
+
 fn main() {
 	exercice1();
 
@@ -73,4 +77,15 @@ fn main() {
 	println!("{}", ma_chaine);
 
 	exercice4();
+
+ 	let texte = String::from("Rust est super");
+	let extrait = &texte[9..];
+	println!("{}", extrait);
+
+	let debut_bonjour = premiers_caracteres("bonjour", 4);
+	println!("{}", debut_bonjour);
+
+	let bonsoir: String = String::from("bonsoir");
+	let debut_bonsoir = premiers_caracteres(&bonsoir, 4);
+	println!("{}", debut_bonsoir);
 }
