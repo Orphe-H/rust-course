@@ -79,6 +79,33 @@ fn statut_age(age: u32) {
     println!("{}", statut);
 }
 
+fn frais_montant(montant: u32) {
+    let frais = if montant > 100 { montant * 5 / 100 } else { 0 };
+    println!("frais : {}", frais);
+}
+
+fn simple_match(n: i32) {
+    match n {
+        1 => println!("un"),
+        2 => println!("deux"),
+        _ => println!("autre"),
+        /*
+        133 |     match n {
+            |           ^ patterns `i32::MIN..=0_i32` and `3_i32..=i32::MAX` not covered
+            |
+            = note: the matched value is of type `i32`
+        help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern, a match arm with multiple or-patterns as shown, or multiple match arms
+            |
+        135 ~         2 => println!("deux"),
+        136 ~         i32::MIN..=0_i32 | 3_i32..=i32::MAX => todo!(),
+            |
+
+        For more information about this error, try `rustc --explain E0004`.
+        error: could not compile `d-conditions` (bin "d-conditions") due to 1 previous error
+         */
+    }
+}
+
 fn resultat_note(note: i32) {
     match note {
         8 | 9 => println!("repêchage"),
@@ -86,11 +113,6 @@ fn resultat_note(note: i32) {
         10..=20 => println!("échec"),
         _ => println!("note invalide"),
     }
-}
-
-fn frais_montant(montant: u32) {
-    let frais = if montant > 100 { montant * 5 / 100 } else { 0 };
-    println!("frais : {}", frais);
 }
 
 fn main() {
@@ -139,25 +161,7 @@ fn main() {
     frais_montant(montant);
 
     let n: i32 = 10;
-    match n {
-        1 => println!("un"),
-        2 => println!("deux"),
-        _ => println!("autre"),
-        /*
-        133 |     match n {
-            |           ^ patterns `i32::MIN..=0_i32` and `3_i32..=i32::MAX` not covered
-            |
-            = note: the matched value is of type `i32`
-        help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern, a match arm with multiple or-patterns as shown, or multiple match arms
-            |
-        135 ~         2 => println!("deux"),
-        136 ~         i32::MIN..=0_i32 | 3_i32..=i32::MAX => todo!(),
-            |
-
-        For more information about this error, try `rustc --explain E0004`.
-        error: could not compile `d-conditions` (bin "d-conditions") due to 1 previous error
-         */
-    }
+    simple_match(n);
 
     resultat_note(8);
 }
