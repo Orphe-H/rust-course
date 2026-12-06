@@ -10,6 +10,7 @@ rust-course /
 |  └── b-types
 |  └── c-functions
 |  └── d-conditions
+|  └── e-loops
 ├─ 02-file-manipulation
 ├─ 03-error-handling
 └── ...
