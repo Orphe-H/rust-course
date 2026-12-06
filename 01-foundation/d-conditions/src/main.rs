@@ -79,6 +79,15 @@ fn statut_age(age: u32) {
     println!("{}", statut);
 }
 
+fn resultat_note(note: i32) {
+    match note {
+        8 | 9 => println!("repêchage"),
+        0..=9 => println!("échec"),
+        10..=20 => println!("échec"),
+        _ => println!("note invalide"),
+    }
+}
+
 fn frais_montant(montant: u32) {
     let frais = if montant > 100 { montant * 5 / 100 } else { 0 };
     println!("frais : {}", frais);
@@ -149,4 +158,6 @@ fn main() {
         error: could not compile `d-conditions` (bin "d-conditions") due to 1 previous error
          */
     }
+
+    resultat_note(8);
 }
