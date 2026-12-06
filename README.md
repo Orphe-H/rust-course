@@ -9,6 +9,7 @@ rust-course /
 |  └── a-variables
 |  └── b-types
 |  └── c-functions
+|  └── d-conditions
 ├─ 02-file-manipulation
 ├─ 03-error-handling
 └── ...
