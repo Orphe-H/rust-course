@@ -32,7 +32,7 @@ La règle : `String` se déplace, `&str` et `i32` se copient.
 
 2. **Les références : emprunter sans prendre possession**
 
-Si l'on veut *utiliser* une valeur sans la prendre, on passe une **référence** (`&`), qu'on appelle un **emprunt** (*borrowing*) :
+Si l'on veut _utiliser_ une valeur sans la prendre, on passe une **référence** (`&`), qu'on appelle un **emprunt** (_borrowing_) :
 
 ```rust
 fn longueur(texte: &String) -> usize {
@@ -107,9 +107,9 @@ fn main() {
 **À consulter**
 
 - The **Rust Programming Language**, chapitre 4 : **Understanding Ownership**
-  - 4.1 *What is Ownership?*
-  - 4.2 *References and Borrowing*
-  - 4.3 *The Slice Type*
+    - 4.1 _What is Ownership?_
+    - 4.2 _References and Borrowing_
+    - 4.3 _The Slice Type_
 
 Lis ces ressources **après** avoir tenté l'exercice, pas avant.
 
@@ -133,15 +133,17 @@ Travaille dans un crate vierge (`cargo new ownership`). À chaque erreur, lis le
 
 ## Partie 4 : provoquer les erreurs d'emprunt
 
-Reprends la partie 3 et provoque volontairement ces deux erreurs, lis-les, puis corrige :
+Reprends la partie 3 et provoque volontairement ces deux erreurs, lis-les **en entier**, puis corrige :
 
-1. appeler `ajouter_exclamation` **deux fois en même temps** (crée deux `&mut` qui vivent simultanément — arrange-toi pour que les deux références soient utilisées après) ;
-2. passer `&s` (immuable) à une fonction qui attend `&mut String`.
+1. **Deux emprunts mutables simultanés** : à partir d'une variable `let mut s = String::from("Nissan");`, crée deux références `&mut` sur `s` (`r1` puis `r2`), puis utilise **`r1` après avoir créé `r2`** (par exemple en appelant `ajouter_exclamation(r1)` puis `ajouter_exclamation(r2)`). Lis l'erreur `E0499`, puis corrige en faisant en sorte que le premier emprunt ne soit plus utilisé quand le second est créé (utilise `r1` **avant** de créer `r2`).
+2. **Mauvaise mutabilité** : déclare `let s = String::from("Mercedes");` et passe `&s` (immuable) à `ajouter_exclamation`, qui attend un `&mut String`. Lis l'erreur `E0308` (`types differ in mutability`), puis corrige en déclarant `s` avec `mut` et en passant `&mut s`.
+
+> Indice pour le point 1 : le compilateur ne regarde pas où les références sont créées mais **jusqu'où elles sont utilisées**. Un emprunt reste vivant jusqu'à sa dernière utilisation (c'est le _NLL_, Non-Lexical Lifetimes). Si `r1` n'est plus utilisée après la création de `r2`, il n'y a pas d'erreur.
 
 ## Partie 5 : les slices
 
 1. Avec `let texte = String::from("Rust est super");`, extrais `"super"` avec un slice `&texte[a..b]` (calcule les indices, ou trouve-les à l'œil : les indices sont en octets).
-2. Écris une fonction `premiers_caracteres(texte: &str, n: usize) -> &str` qui retourne les `n` premiers caractères avec `&texte[..n]`. Appelle-la avec un littéral `"bonjour"` et avec un `String` : les deux fonctionnent grâce au *deref coercion* — c'est toute la puissance de prendre `&str`.
+2. Écris une fonction `premiers_caracteres(texte: &str, n: usize) -> &str` qui retourne les `n` premiers caractères avec `&texte[..n]`. Appelle-la avec un littéral `"bonjour"` et avec un `String` : les deux fonctionnent grâce au _deref coercion_ — c'est toute la puissance de prendre `&str`.
 
 **Pour valider**, réponds dans tes propres mots :
 

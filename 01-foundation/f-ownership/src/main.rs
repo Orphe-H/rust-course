@@ -32,32 +32,28 @@ fn ajouter_exclamation(texte: &mut String) {
 }
 
 fn exercice4() {
-	let mut voiture = String::from("Nissan");
-	let new_voiture = &mut voiture;
-	// let new_voiture_2 = &mut voiture;
-	ajouter_exclamation(new_voiture);
-	/*  error[E0499]: cannot borrow `voiture` as mutable more than once at a time */
-	// ajouter_exclamation(new_voiture_2);
-	println!("{}", new_voiture);
-	// println!("{}", new_voiture_2);
+    let mut voiture = String::from("Nissan");
+    // let r1 = &mut voiture;
+    // let r2 = &mut voiture; // error[E0499]: cannot borrow `voiture` as mutable more than once at a time
+    // ajouter_exclamation(r1);
+    // ajouter_exclamation(r2);
 
-	// let s = String::from("Mercedes");
-	// ajouter_exclamation(&s);
-	/* error[E0308]: mismatched types
-  --> src/main.rs:45:22
-   |
-	45 |     ajouter_exclamation(&s);
-   |     ------------------- ^^ types differ in mutability
-   |     |
-   |     arguments to this function are incorrect
-   |
-   = note: expected mutable reference `&mut String`
-                      found reference `&String`
-	note: function defined here
-  --> src/main.rs:30:4
-   |
-	30 | fn ajouter_exclamation(texte: &mut String) {
-   |    ^^^^^^^^^^^^^^^^^^^ ------------------ */
+    // correction 
+    let r1 = &mut voiture;
+    ajouter_exclamation(r1);
+    let r2 = &mut voiture;
+    ajouter_exclamation(r2);
+    println!("{}", voiture);
+
+    // let s = String::from("Mercedes");
+    // ajouter_exclamation(&s);
+    // ❌error[E0308]: mismatched types
+    //    expected `&mut String`, found `&String` (types differ in mutability)
+
+    // Correction
+    let mut s = String::from("Mercedes");
+    ajouter_exclamation(&mut s);
+    println!("{}", s);
 }
 
 fn premiers_caracteres(texte: &str, n: usize) -> &str {
