@@ -27,10 +27,19 @@ fn afficher(texte: &str) {
 	println!("{} : {}", texte, texte.len());
 }
 
+fn ajouter_exclamation(texte: &mut String) {
+	texte.push_str(" !");
+}
+
 fn main() {
 	exercice1();
 
 	let texte_a_afficher = String::from("bonjour tout le monde");
 	afficher(&texte_a_afficher);
 	println!("{}", texte_a_afficher);
+
+	let mut chaine = String::from("bonsoir tout le monde");
+	let ma_chaine = &mut chaine;
+	ajouter_exclamation(ma_chaine);
+	println!("{}", ma_chaine);
 }
