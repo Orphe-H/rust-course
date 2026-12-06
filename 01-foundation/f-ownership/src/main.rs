@@ -89,3 +89,8 @@ fn main() {
 	let debut_bonsoir = premiers_caracteres(&bonsoir, 4);
 	println!("{}", debut_bonsoir);
 }
+
+// valider
+// 1- la valeur de s1 est déplacée (move) vers s2. ça ne compile parce que s1 n'est plus propriétaire de la valeur.
+// 2- 1 seul emprunt mutable simultané est autorisé. Plusieurs emprunts immuables sont autorisés.
+// 3- on gagne le support de String et &str
