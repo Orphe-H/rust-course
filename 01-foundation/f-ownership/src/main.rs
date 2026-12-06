@@ -21,9 +21,16 @@ fn exercice1() {
 
     println!("{}", a);
     println!("{}", b);
+}
 
+fn afficher(texte: &str) {
+	println!("{} : {}", texte, texte.len());
 }
 
 fn main() {
-    exercice1();
+	exercice1();
+
+	let texte_a_afficher = String::from("bonjour tout le monde");
+	afficher(&texte_a_afficher);
+	println!("{}", texte_a_afficher);
 }
