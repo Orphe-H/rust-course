@@ -51,36 +51,36 @@ fn afficher_signe(n: i32) {
 }
 
 fn statut_age(age: u32) {
-	let statut = if age >= 18 { "majeur" } else { "mineur" };
+    let statut = if age >= 18 { "majeur" } else { "mineur" };
     println!("{}", statut);
-    let statut = if age >= 18 { 
-    	"majeur"
-     /*  "majeur";
-           | |         ---------
-           | |         |       |
-           | |         |       help: consider removing this semicolon
-           | |         expected because of this
+    let statut = if age >= 18 {
+        "majeur"
+        /*  "majeur";
+               | |         ---------
+               | |         |       |
+               | |         |       help: consider removing this semicolon
+               | |         expected because of this
+            58 | |     } else {
+            59 | |         "mineur"
+               | |         ^^^^^^^^ expected `()`, found `&str`
+        */
+        /*
+        57 | |         "majeur"
+           | |         -------- expected because of this
         58 | |     } else {
-        59 | |         "mineur"
-           | |         ^^^^^^^^ expected `()`, found `&str` 
-    */
-    /*
-    57 | |         "majeur"
-       | |         -------- expected because of this
-    58 | |     } else {
-    59 | |         0
-       | |         ^ expected `&str`, found integer
-    60 | |     };
-       | |_____- `if` and `else` have incompatible types
-    */
-    } else { 
-     	"mineur"
+        59 | |         0
+           | |         ^ expected `&str`, found integer
+        60 | |     };
+           | |_____- `if` and `else` have incompatible types
+        */
+    } else {
+        "mineur"
     };
     println!("{}", statut);
 }
 
 fn frais_montant(montant: u32) {
-	let frais = if montant > 100 { montant * 5/ 100 } else { 0 };
+    let frais = if montant > 100 { montant * 5 / 100 } else { 0 };
     println!("frais : {}", frais);
 }
 
@@ -128,4 +128,25 @@ fn main() {
 
     let montant: u32 = 7000;
     frais_montant(montant);
+
+    let n: i32 = 10;
+    match n {
+        1 => println!("un"),
+        2 => println!("deux"),
+        _ => println!("autre"),
+        /*
+        133 |     match n {
+            |           ^ patterns `i32::MIN..=0_i32` and `3_i32..=i32::MAX` not covered
+            |
+            = note: the matched value is of type `i32`
+        help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern, a match arm with multiple or-patterns as shown, or multiple match arms
+            |
+        135 ~         2 => println!("deux"),
+        136 ~         i32::MIN..=0_i32 | 3_i32..=i32::MAX => todo!(),
+            |
+
+        For more information about this error, try `rustc --explain E0004`.
+        error: could not compile `d-conditions` (bin "d-conditions") due to 1 previous error
+         */
+    }
 }
