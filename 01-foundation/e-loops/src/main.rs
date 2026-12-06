@@ -36,10 +36,31 @@ fn exercice3() {
     }
 }
 
+fn exercice4() {
+    let mut n = 0;
+    let mut nb_affichage = 0;
+    loop {
+        n += 1;
+        if n > 20 {
+            break;
+        }
+
+        if n % 3 == 0 {
+            continue;
+        }
+
+        println!("{}", n);
+        nb_affichage += 1;
+    }
+    println!("{}", nb_affichage); // j'en trouve 14
+}
+
 fn main() {
     exercice1();
 
     exercice2();
 
     exercice3();
+
+    exercice4();
 }
