@@ -55,6 +55,17 @@ fn exercice4() {
     println!("{}", nb_affichage); // j'en trouve 14
 }
 
+fn exercice5() {
+    'boucle_i: for i in 1..=5 {
+        for j in 1..=5 {
+            if i * j > 10 {
+                println!("{} * {} = {}", i, j, i * j);
+                break 'boucle_i;
+            }
+        }
+    }
+}
+
 fn main() {
     exercice1();
 
@@ -63,4 +74,6 @@ fn main() {
     exercice3();
 
     exercice4();
+
+    exercice5();
 }
