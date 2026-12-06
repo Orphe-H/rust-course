@@ -79,8 +79,9 @@ fn main() {
 }
 
 // validation
-// 1- La différence est que loop s'execute indéfiniment tant qu'une instruction break ne s'execute pas
-// tandis while se répète jusqu'à ce que la condition soit remplie.  J'utilise while quand je connais la
-// condition de sortie et loop quand je cherche à obtenir un résultat avant de quitter la boucle.
-// 2- on utilise un for pour une collection car on connais les valeurs de cette collection.
+// 1- while répète son bloc tant que sa condition est vraie tandis que loop se répète
+// indéfiniment jusqu'à ce que break s'execute à l'intérieur du bloc.
+// Je choisis while quand la condition d'arrêt est connue d'avance et loop quand la sortie
+// se décide dans le corps de la boucle.
+// 2- for car il parcours les valeurs d'une collection sans gérer les indices à la main.
 // 3- continue saute une itération tandis que break quitte la boucle.
