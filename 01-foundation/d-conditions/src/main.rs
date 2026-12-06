@@ -115,6 +115,15 @@ fn resultat_note(note: i32) {
     }
 }
 
+fn categorie_temperature_match(temperature: i32) {
+    match temperature {
+        t if t < 0 => println!("gel"),
+        t if t < 15 => println!("froid"),
+        t if t < 25 => println!("doux"),
+        _ => println!("chaud"),
+    }
+}
+
 fn main() {
     let reussite: bool = true;
     let note: u32 = 13;
@@ -164,4 +173,10 @@ fn main() {
     simple_match(n);
 
     resultat_note(8);
+
+    categorie_temperature_match(-3);
+    categorie_temperature_match(8);
+    categorie_temperature_match(20);
+    categorie_temperature_match(31);
+    // on obtient les mêmes résultats
 }
