@@ -88,6 +88,7 @@ fn simple_match(n: i32) {
     match n {
         1 => println!("un"),
         2 => println!("deux"),
+        3 => println!("match"),
         _ => println!("autre"),
         /*
         133 |     match n {
