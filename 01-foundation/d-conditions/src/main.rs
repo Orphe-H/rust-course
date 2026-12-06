@@ -125,16 +125,16 @@ fn categorie_temperature_match(temperature: i32) {
 }
 
 fn nom_jour(jour: i32) {
-	match jour {
-		1 => println!("lundi"),
-		2 => println!("mardi"),
-		3 => println!("mercredi"),
-		4 => println!("jeudi"),
-		5 => println!("vendredi"),
-		6 => println!("samedi"),
-		7 => println!("dimanche"),
-		_ => println!("jour invalide")
-	}
+    match jour {
+        1 => println!("lundi"),
+        2 => println!("mardi"),
+        3 => println!("mercredi"),
+        4 => println!("jeudi"),
+        5 => println!("vendredi"),
+        6 => println!("samedi"),
+        7 => println!("dimanche"),
+        _ => println!("jour invalide"),
+    }
 }
 
 fn main() {
@@ -196,3 +196,11 @@ fn main() {
     let jour: i32 = 4;
     nom_jour(jour);
 }
+
+// validation
+// 1- parce que if ne prend qu'un booléen et ne convertit pas de nombre ou autre en booléen.
+// 2- pour un bloc if / else if / else un seul bloc s'execute, le premier qui rempli sa condition.
+// 3- il sert à définir une expression.
+// 4- au lieu des ternaires on utilise if comme une expression. Pour cela on s'assure que la derniere ligne de chaque bloc ne se termine pas par un ; et que le type retourné par chaque bloc soit le même.
+// 5- parce que le match doit être exhaustif et couvrir toutes les valeurs possibles. le motif _ représente un joker pour contenir toutes les valeurs qui ne sont pas couvertes par les autres bras.
+// 6- Je préfère un match quand j'ai plus de 2 valeurs bien connus pour ma variable et je n'ai pas de condition complexe.
