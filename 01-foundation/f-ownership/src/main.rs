@@ -91,6 +91,6 @@ fn main() {
 }
 
 // valider
-// 1- la valeur de s1 est déplacée (move) vers s2. ça ne compile parce que s1 n'est plus propriétaire de la valeur.
+// 1- la propriété de la chaîne est déplacée vers s2. ça ne compile parce que s1 n'est plus propriétaire de la valeur et est invalidée.
 // 2- 1 seul emprunt mutable simultané est autorisé. Plusieurs emprunts immuables sont autorisés.
-// 3- on gagne le support de String et &str
+// 3- Prendre &str plutôt que String évite de prendre la propriété 
