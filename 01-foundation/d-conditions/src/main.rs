@@ -28,9 +28,9 @@ fn conditions_combinees() {
     println!("{}", (a > b) || (b > 5));
     println!("{}", !(a == b));
 
-    println!("{}", a < b && b < 20);
-    println!("{}", a > b || b > 5);
-    println!("{}", !(a == b));
+    println!("{}", true && true);
+    println!("{}", false || false);
+    println!("{}", !false);
 }
 
 fn afficher_signe(n: i32) {
