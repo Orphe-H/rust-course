@@ -167,7 +167,7 @@ Lis cette ressource **après** avoir tenté l'exercice, pas avant.
 
 ## Partie 4 : `break` et `continue`
 
-Affiche tous les entiers de 1 à 20, **sauf** les multiples de 3 : utilise `continue` pour les sauter, et un compteur + `break` pour t'arrêter après le dernier affiché. Compte le nombre d'affichages et vérifie qu'il est bien de 13 (1 à 20, moins les 6 multiples de 3).
+Affiche tous les entiers de 1 à 20, **sauf** les multiples de 3 : utilise `continue` pour les sauter, et un compteur + `break` pour t'arrêter après le dernier affiché. Compte le nombre d'affichages et vérifie qu'il est bien de 14 (1 à 20, moins les 6 multiples de 3).
 
 ## Partie 5 : boucles imbriquées
 

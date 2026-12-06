@@ -52,7 +52,7 @@ fn exercice4() {
         println!("{}", n);
         nb_affichage += 1;
     }
-    println!("{}", nb_affichage); // j'en trouve 14
+    println!("{}", nb_affichage);
 }
 
 fn exercice5() {
