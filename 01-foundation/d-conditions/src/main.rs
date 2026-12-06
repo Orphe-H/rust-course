@@ -50,6 +50,40 @@ fn afficher_signe(n: i32) {
     println!("{} est de signe {}", n, signe);
 }
 
+fn statut_age(age: u32) {
+	let statut = if age >= 18 { "majeur" } else { "mineur" };
+    println!("{}", statut);
+    let statut = if age >= 18 { 
+    	"majeur"
+     /*  "majeur";
+           | |         ---------
+           | |         |       |
+           | |         |       help: consider removing this semicolon
+           | |         expected because of this
+        58 | |     } else {
+        59 | |         "mineur"
+           | |         ^^^^^^^^ expected `()`, found `&str` 
+    */
+    /*
+    57 | |         "majeur"
+       | |         -------- expected because of this
+    58 | |     } else {
+    59 | |         0
+       | |         ^ expected `&str`, found integer
+    60 | |     };
+       | |_____- `if` and `else` have incompatible types
+    */
+    } else { 
+     	"mineur"
+    };
+    println!("{}", statut);
+}
+
+fn frais_montant(montant: u32) {
+	let frais = if montant > 100 { montant * 5/ 100 } else { 0 };
+    println!("frais : {}", frais);
+}
+
 fn main() {
     let reussite: bool = true;
     let note: u32 = 13;
@@ -88,4 +122,10 @@ fn main() {
     afficher_signe(-5);
     afficher_signe(0);
     afficher_signe(7);
+
+    let age: u32 = 22;
+    statut_age(age);
+
+    let montant: u32 = 7000;
+    frais_montant(montant);
 }
