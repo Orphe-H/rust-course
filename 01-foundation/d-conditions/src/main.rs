@@ -129,6 +129,18 @@ fn nom_jour(jour: i32) {
     let nom = match jour {
         1 => "lundi",
         2 => "mardi",
+        /*
+         _______________-
+        130 | |         1 => "lundi",
+            | |              ------- this is found to be of type `&str`
+        131 | |         2 => 2,
+            | |              ^ expected `&str`, found integer
+        132 | |         3 => "mercredi",
+        ...   |
+        137 | |         _ => "jour invalide",
+        138 | |     };
+            | |_____- `match` arms have incompatible types
+          */
         3 => "mercredi",
         4 => "jeudi",
         5 => "vendredi",
