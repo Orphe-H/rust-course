@@ -16,11 +16,11 @@ use std::path::Path;
 
 2. **`Path` et `PathBuf` : la même distinction que `&str` / `String`**
 
-| | `&Path` | `PathBuf` |
-|:--|:--|:--|
-| Rôle | une **vue** sur un chemin | un chemin **possédé**, modifiable |
-| Analogie | `&str` | `String` |
-| Création | `Path::new("...")` | `PathBuf::new()`, `PathBuf::from("...")` |
+|          | `&Path`                   | `PathBuf`                                |
+| :------- | :------------------------ | :--------------------------------------- |
+| Rôle     | une **vue** sur un chemin | un chemin **possédé**, modifiable        |
+| Analogie | `&str`                    | `String`                                 |
+| Création | `Path::new("...")`        | `PathBuf::new()`, `PathBuf::from("...")` |
 
 ```rust
 use std::path::{Path, PathBuf};
