@@ -49,4 +49,4 @@ fn main() {
 // validation
 // 1- notes[100] panic quand l'index n'existe pas tandis qu'avec notes.get(100) on reçoit un None quand l'index n'existe pas et Some(valeur) quand il existe.
 // 2- parce que la collection sera modifiée après l'insert, insert emprunte le HashMap de façon mutable.
-// 3-une clé ne peut existe en double valeur dans un HashMap elle sera écrasé si on l'insère de nouveau. Pour un HashSet la nouvelle insertion est ignorée.
+// 3- une clé ne peut existe en double valeur dans un HashMap elle sera écrasé si on l'insère de nouveau. Pour un HashSet la nouvelle insertion est ignorée.
