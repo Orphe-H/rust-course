@@ -12,4 +12,11 @@ fn main() {
     }
     let moy_notes: f32 = somme_notes as f32 / nb_notes as f32;
     println!("moyenne : {moy_notes}");
+
+    // part 2
+    println!("{}", notes[0]);
+    println!("{:?}", notes.get(100)); // il donne None
+    if notes.get(100).is_none() {
+        println!("indice hors bornes")
+    }
 }
