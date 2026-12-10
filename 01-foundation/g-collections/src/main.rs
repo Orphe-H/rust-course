@@ -41,6 +41,7 @@ fn main() {
 
     // part 4
     let unique_mots: HashSet<_> = mots.iter().copied().collect();
-    let mut unique_mots_vec: Vec<_> = unique_mots.into_iter().collect();
-    unique_mots_vec.sort();
+    let mut unique_mots_tri: Vec<_> = unique_mots.into_iter().collect();
+    unique_mots_tri.sort();
+    println!("{:?}", unique_mots_tri);
 }
