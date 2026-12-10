@@ -1,3 +1,5 @@
+use std::collections::HashMap;
+
 fn main() {
     // part 1
     let mut notes = vec![10, 17, 9, 14];
@@ -18,5 +20,22 @@ fn main() {
     println!("{:?}", notes.get(100)); // il donne None
     if notes.get(100).is_none() {
         println!("indice hors bornes")
+    }
+
+    // part 3
+    let mots = vec!["chat", "chien", "chat", "oiseau", "chien", "chat"];
+    let mut carte: HashMap<&str, u32> = HashMap::new();
+    for mot in &mots {
+        if carte.contains_key(mot) {
+            let mot_option = carte.get(mot);
+            carte.insert(mot, mot_option.copied().unwrap_or(0) + 1);
+        } else {
+            carte.insert(mot, 1);
+        }
+    }
+    println!("{:?}", carte);
+
+    for (mot, compte) in &carte {
+        println!("{} {}", mot, compte);
     }
 }
