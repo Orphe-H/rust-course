@@ -45,3 +45,8 @@ fn main() {
     unique_mots_tri.sort();
     println!("{:?}", unique_mots_tri);
 }
+
+// validation
+// 1- notes[100] panic quand l'index n'existe pas tandis qu'avec notes.get(100) on reçoit un None quand l'index n'existe pas
+// 2- parce que la collection sera modifiée après l'insert
+// 3-une clé ne peut existe en double valeur dans un HashMap elle sera écrasé si on l'insère de nouveau. Un HashSet contient des valeurs uniques donc il écrase la valeur existante aussi.
