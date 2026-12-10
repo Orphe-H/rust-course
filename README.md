@@ -12,6 +12,7 @@ rust-course /
 |  └── d-conditions
 |  └── e-loops
 |  └── f-ownership
+|  └── g-collections
 ├─ 02-file-manipulation
 ├─ 03-error-handling
 └── ...
