@@ -14,5 +14,6 @@ rust-course /
 |  └── f-ownership
 |  └── g-collections
 ├─ 02-file-manipulation
+|  └── a-paths
 ├─ 03-error-handling
 └── ...
