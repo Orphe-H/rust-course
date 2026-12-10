@@ -1,4 +1,4 @@
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 fn main() {
     // part 1
@@ -38,4 +38,7 @@ fn main() {
     for (mot, compte) in &carte {
         println!("{} {}", mot, compte);
     }
+
+    // part 4
+    let unique_mots: HashSet<_> = mots.iter().copied().collect();
 }
