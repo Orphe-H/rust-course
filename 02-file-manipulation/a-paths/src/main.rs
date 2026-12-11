@@ -56,3 +56,8 @@ fn main() {
     println!("{:?}", buf.display());
     println!("{:?}", buf.extension());
 }
+
+// valider
+// 1- parce que le fomat des chemins change en fonction du système d'exploitation / sous linux ou MacOS et \ sur windows
+// 2- il renvoi un Some parce qu'il n'y a pas forcément un fichier par exemple pour un chemin se terminant par / 
+// 3- il part du dossier d'execution de l'executable.
