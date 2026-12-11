@@ -33,4 +33,19 @@ fn main() {
     verify("src");
     verify("Cargo.toml");
     verify("ce_fichier_n_existe_pas.txt");
+
+    // part 4
+    // 2- j'obtiens ceci
+    /*
+    false
+    false
+    false
+    false
+    false
+    false
+    false
+    false
+    false
+     */
+    //3- un chemin relatif est obtenu depuis le dossier courant d'execution du binaire.
 }
