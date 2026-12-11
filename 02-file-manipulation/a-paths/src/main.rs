@@ -60,6 +60,6 @@ fn main() {
 }
 
 // valider
-// 1- parce que le fomat des chemins change en fonction du système d'exploitation / sous linux ou MacOS et \ sur windows
-// 2- il renvoi un Some parce qu'il n'y a pas forcément un fichier par exemple pour un chemin se terminant par /
-// 3- il part du dossier d'execution de l'executable.
+// 1- join plutôt que format! : join utilise le bon séparateur selon le système d'exploitation (/ ou \) et évite les erreurs comme un double séparateur (data//notes.txt) ou un chemin qui part de la racine par accident.
+// 2- file_name() renvoie un Option : un chemin n'a pas toujours de nom de fichier, par exemple / ou docs/... Rust renvoie donc Some(nom) quand il y en a un et None sinon, au lieu de planter ou d'inventer un nom.
+// 3- Un chemin relatif part du dossier courant du processus, c'est-à-dire du dossier depuis lequel on lance la commande, et non de l'endroit où se trouve le binaire dans target/.
