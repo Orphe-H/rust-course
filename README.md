@@ -15,5 +15,6 @@ rust-course /
 |  └── g-collections
 ├─ 02-file-manipulation
 |  └── a-paths
+|  └── b-fs
 ├─ 03-error-handling
 └── ...
