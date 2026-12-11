@@ -2,10 +2,12 @@ use std::path::{Path, PathBuf};
 
 fn verify(elem: &str) {
     let chemin = Path::new(elem);
-
-    println!("{}", chemin.exists());
-    println!("{}", chemin.is_dir());
-    println!("{}", chemin.is_file());
+    println!(
+        "{elem} : exists={} dir={} file={}",
+        chemin.exists(),
+        chemin.is_dir(),
+        chemin.is_file()
+    );
 }
 
 fn main() {
