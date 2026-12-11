@@ -1,4 +1,4 @@
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 fn verify(elem: &str) {
     let chemin = Path::new(elem);
@@ -48,4 +48,11 @@ fn main() {
     false
      */
     //3- un chemin relatif est obtenu depuis le dossier courant d'execution du binaire.
+
+    // part 5
+    let mut buf = PathBuf::new();
+    buf.push("dossier");
+    buf.push("fichier.txt");
+    println!("{:?}", buf.display());
+    println!("{:?}", buf.extension());
 }
