@@ -1,7 +1,15 @@
 use std::path::Path;
 
+fn verify(elem: &str) {
+    let chemin = Path::new(elem);
+
+    println!("{}", chemin.exists());
+    println!("{}", chemin.is_dir());
+    println!("{}", chemin.is_file());
+}
+
 fn main() {
-	// part 1
+    // part 1
     let chemin_notes = Path::new("data").join("notes.txt");
     println!("{}", chemin_notes.display());
     let chemin_archive = Path::new("data").join("archive").join("notes.txt");
@@ -20,4 +28,9 @@ fn main() {
     println!("{:?}", docs.file_stem());
     println!("{:?}", docs.extension());
     println!("{:?}", docs.parent());
+
+    // part 3
+    verify("src");
+    verify("Cargo.toml");
+    verify("ce_fichier_n_existe_pas.txt");
 }
